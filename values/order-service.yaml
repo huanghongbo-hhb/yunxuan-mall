@@ -1,5 +1,5 @@
 fullnameOverride: order-service
-replicaCount: 1
+replicaCount: 2
 port: 8080
 
 imagePullSecretsName: "default-registry-secret"
@@ -11,7 +11,7 @@ image:
 resources:
   requests:
     cpu: 50m
-    mem: 64Mi
-  limits:
-    cpu: 200m
     mem: 128Mi
+  limits:
+    cpu: 500m
+    mem: 256Mi

@@ -15,7 +15,7 @@
 ## 构建
 
 ```bash
-make build SERVICE=order-service
+make build SERVICE=order-service APP_VERSION=v1.9.0
 docker build -t order-service .
 ```
 
