@@ -1,3 +1,4 @@
 src/*/*-service
 src/api-gateway/api-gateway
 src/mall-web/mall-web
+dist/
