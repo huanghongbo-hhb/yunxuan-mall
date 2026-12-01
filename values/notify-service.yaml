@@ -1,0 +1,17 @@
+fullnameOverride: notify-service
+replicaCount: 1
+port: 8083
+
+imagePullSecretsName: "default-registry-secret"
+
+image:
+  repository: "koderover.tencentcloudcr.com/edu/notify-service"
+  tag: "latest"
+
+resources:
+  requests:
+    cpu: 50m
+    mem: 64Mi
+  limits:
+    cpu: 200m
+    mem: 128Mi
