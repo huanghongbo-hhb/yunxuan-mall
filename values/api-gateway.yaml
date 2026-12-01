@@ -5,7 +5,7 @@ port: 8000
 imagePullSecretsName: "default-registry-secret"
 
 image:
-  repository: "koderover.tencentcloudcr.com/edu/api-gateway"
+  repository: "koderover.tencentcloudcr.com/test/api-gateway"
   tag: "latest"
 
 resources:
