@@ -1,0 +1,4 @@
+# 订单服务运行配置，随镜像发布到 /workspace/config.yaml
+order_timeout_minutes: 30
+max_items_per_order: 50
+coupon_stack_enabled: true

@@ -36,6 +36,7 @@ func main() {
 		})
 	})
 
+	loadConfig()
 	go worker()
 
 	log.Printf("INFO  %s %s started, listening on %s", serviceName, version(), listenAddr)
