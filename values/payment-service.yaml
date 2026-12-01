@@ -1,0 +1,17 @@
+fullnameOverride: payment-service
+replicaCount: 1
+port: 8081
+
+imagePullSecretsName: "default-registry-secret"
+
+image:
+  repository: "koderover.tencentcloudcr.com/edu/payment-service"
+  tag: "latest"
+
+resources:
+  requests:
+    cpu: 50m
+    mem: 64Mi
+  limits:
+    cpu: 200m
+    mem: 128Mi

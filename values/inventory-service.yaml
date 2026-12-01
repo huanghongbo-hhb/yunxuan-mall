@@ -1,0 +1,17 @@
+fullnameOverride: inventory-service
+replicaCount: 1
+port: 8082
+
+imagePullSecretsName: "default-registry-secret"
+
+image:
+  repository: "koderover.tencentcloudcr.com/edu/inventory-service"
+  tag: "latest"
+
+resources:
+  requests:
+    cpu: 50m
+    mem: 64Mi
+  limits:
+    cpu: 200m
+    mem: 128Mi
