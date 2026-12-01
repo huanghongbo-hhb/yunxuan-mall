@@ -10,6 +10,9 @@ import (
 	"time"
 )
 
+// buildVersion 在构建时通过 -ldflags 注入，见 Makefile。
+var buildVersion = "v1.8.0"
+
 const (
 	serviceName = "order-service"
 	listenAddr  = ":8080"
@@ -45,7 +48,7 @@ func version() string {
 	if v := os.Getenv("APP_VERSION"); v != "" {
 		return v
 	}
-	return "v1.8.0"
+	return buildVersion
 }
 
 type logWriter struct{}
