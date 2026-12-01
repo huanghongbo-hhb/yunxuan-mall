@@ -51,5 +51,7 @@ func version() string {
 type logWriter struct{}
 
 func (logWriter) Write(b []byte) (int, error) {
-	return os.Stdout.Write(append([]byte(time.Now().Format("2006-01-02T15:04:05.000+08:00")+" "), b...))
+	return os.Stdout.Write(append([]byte(time.Now().In(cst).Format("2006-01-02T15:04:05.000+08:00")+" "), b...))
 }
+
+var cst = time.FixedZone("CST", 8*3600)
