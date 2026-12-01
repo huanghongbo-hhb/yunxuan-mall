@@ -16,7 +16,7 @@
 
 ```bash
 make build SERVICE=order-service
-docker build --build-arg service=order-service -t order-service .
+docker build -t order-service .
 ```
 
 部署使用 Helm，各服务的 Values 位于 `values/<service>.yaml`。
