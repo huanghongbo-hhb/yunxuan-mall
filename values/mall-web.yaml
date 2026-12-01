@@ -1,0 +1,17 @@
+fullnameOverride: mall-web
+replicaCount: 1
+port: 3000
+
+imagePullSecretsName: "default-registry-secret"
+
+image:
+  repository: "koderover.tencentcloudcr.com/edu/mall-web"
+  tag: "latest"
+
+resources:
+  requests:
+    cpu: 50m
+    mem: 64Mi
+  limits:
+    cpu: 200m
+    mem: 128Mi
